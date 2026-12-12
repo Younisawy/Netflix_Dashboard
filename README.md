@@ -109,4 +109,9 @@ The average movie fell from **113.8 minutes** for 1990s releases and **112.1** f
 └── sql/
     ├── setup.sql              # table, CSV load and the country/genre views
     └── queries.sql            # the five queries, with the question above each
+
+## Excel (Udemy)
+
+- Cleaned a dataset of 8,807 Netflix titles with 12 variables in Excel: split and trimmed text fields, handled blank values, and sorted and filtered records.
+- Analysed the data with IF, SUMIFS, COUNTIFS, VLOOKUP, XLOOKUP and Pivot Tables, then imported the cleaned file into MySQL Workbench.
 ```
