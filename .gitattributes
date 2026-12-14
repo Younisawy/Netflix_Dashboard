@@ -1,0 +1,4 @@
+*.sql linguist-detectable=true
+data/*.csv linguist-documentation
+*.xlsx linguist-vendored
+*.pbix linguist-vendored
