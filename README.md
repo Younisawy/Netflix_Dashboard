@@ -1,6 +1,6 @@
 # Netflix Titles Dashboard: SQL + Power BI
 
-A portfolio project on the Netflix titles catalogue. I cleaned the raw data in Python, loaded it into MySQL 8, answered five business questions with SQL, and built a one-page Power BI dashboard on top of the results.
+A portfolio project on the Netflix titles catalogue. I cleaned the raw data in Excel, loaded it into MySQL 8, answered five business questions with SQL, and built a one-page Power BI dashboard on top of the results.
 
 ![Netflix dashboard](images/dashboard.png)
 
@@ -10,7 +10,7 @@ The dataset is Netflix's public titles catalogue: **8,807 rows** and 12 columns,
 
 ## Workflow
 
-1. **Cleaning (Python).** Parsed and standardised the columns, and fixed a handful of rows where a duration had been recorded in the rating column. Split the comma-separated `country` and `listed_in` columns into two standalone tables, `netflix_country` and `netflix_genre`, so each country and each genre could be counted on its own.
+1. **Cleaning (Excel).** Cleaned and standardised the columns in Excel: split and trimmed the text fields, handled blank values, sorted and filtered records, and used IF, SUMIFS, COUNTIFS, VLOOKUP, XLOOKUP and pivot tables. I also fixed a handful of rows where a duration had been recorded in the rating column. Then split the comma-separated `country` and `listed_in` columns into two standalone tables, `netflix_country` and `netflix_genre`, so each country and each genre could be counted on its own.
 2. **Analysis (MySQL 8).** Loaded the raw titles file into a `netflix_titles` table, built split views for country and genre, then answered the five questions below with SQL. The queries are in [`sql/queries.sql`](sql/queries.sql) and the table, load and view definitions are in [`sql/setup.sql`](sql/setup.sql).
 3. **Dashboard (Power BI).** Connected Power BI to the same tables and built the page shown above: one KPI card, a movie/TV split, titles by release year, titles by rating, the top 10 countries and the top 10 genres. The report file is [`Netflix-Dashboard.pbix`](Netflix-Dashboard.pbix).
 
